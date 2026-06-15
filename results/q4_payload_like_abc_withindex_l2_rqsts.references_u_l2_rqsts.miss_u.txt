@@ -1,0 +1,8 @@
+
+ Performance counter stats for 'bash -lc for i in $(seq 1 20); do sqlite3 "test.db" < "queries/q4_payload_like_abc.sql" > /dev/null; done' (3 runs):
+
+        51,242,713      l2_rqsts.references:u                                                   ( +-  1.53% )
+        19,096,651      l2_rqsts.miss:u                                                         ( +-  1.41% )
+
+       6.309798505 +- 0.043072529 seconds time elapsed  ( +-  0.68% )
+

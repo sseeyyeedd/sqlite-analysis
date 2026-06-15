@@ -1,0 +1,1069 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 21K of event 'cache-misses:u'
+# Event count (approx.): 26182804
+#
+# Overhead  Command    Shared Object             Symbol                                  
+# ........  .........  ........................  ........................................
+#
+    25.86%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3VdbeExec
+            |
+            ---sqlite3VdbeExec
+               sqlite3_step
+               |          
+               |--0.66%--0x5c5176bc5c56
+               |          0x5c5176bc7fde
+               |          0x5c5176bd3217
+               |          0x5c5176bde233
+               |          0x5c5176bac9e3
+               |          
+               |--0.63%--0x56783a5fcc56
+               |          0x56783a5fefde
+               |          0x56783a60a217
+               |          0x56783a615233
+               |          0x56783a5e39e3
+               |          
+               |--0.63%--0x5fb98351dc56
+               |          0x5fb98351ffde
+               |          0x5fb98352b217
+               |          0x5fb983536233
+               |          0x5fb9835049e3
+               |          
+               |--0.62%--0x5bf3c4928c56
+               |          0x5bf3c492afde
+               |          0x5bf3c4936217
+               |          0x5bf3c4941233
+               |          0x5bf3c490f9e3
+               |          
+               |--0.61%--0x613a2ac7cc56
+               |          0x613a2ac7efde
+               |          0x613a2ac8a217
+               |          0x613a2ac95233
+               |          0x613a2ac639e3
+               |          
+               |--0.59%--0x5a1aa34f2c56
+               |          0x5a1aa34f4fde
+               |          0x5a1aa3500217
+               |          0x5a1aa350b233
+               |          0x5a1aa34d99e3
+               |          
+               |--0.56%--0x629bae90ac56
+               |          0x629bae90cfde
+               |          0x629bae918217
+               |          0x629bae923233
+               |          0x629bae8f19e3
+               |          
+               |--0.56%--0x625ee68cec56
+               |          0x625ee68d0fde
+               |          0x625ee68dc217
+               |          0x625ee68e7233
+               |          0x625ee68b59e3
+               |          
+               |--0.56%--0x61cb68fd6c56
+               |          0x61cb68fd8fde
+               |          0x61cb68fe4217
+               |          0x61cb68fef233
+               |          0x61cb68fbd9e3
+               |          
+               |--0.55%--0x620652a35c56
+               |          0x620652a37fde
+               |          0x620652a43217
+               |          0x620652a4e233
+               |          0x620652a1c9e3
+               |          
+               |--0.55%--0x584477407c56
+               |          0x584477409fde
+               |          0x584477415217
+               |          0x584477420233
+               |          0x5844773ee9e3
+               |          
+               |--0.55%--0x5cabcde75c56
+               |          0x5cabcde77fde
+               |          0x5cabcde83217
+               |          0x5cabcde8e233
+               |          0x5cabcde5c9e3
+               |          
+               |--0.54%--0x6544d5b68c56
+               |          0x6544d5b6afde
+               |          0x6544d5b76217
+               |          0x6544d5b81233
+               |          0x6544d5b4f9e3
+               |          
+               |--0.54%--0x60fcabd5bc56
+               |          0x60fcabd5dfde
+               |          0x60fcabd69217
+               |          0x60fcabd74233
+               |          0x60fcabd429e3
+               |          
+               |--0.54%--0x56d72e5b5c56
+               |          0x56d72e5b7fde
+               |          0x56d72e5c3217
+               |          0x56d72e5ce233
+               |          0x56d72e59c9e3
+               |          
+               |--0.54%--0x59e682193c56
+               |          0x59e682195fde
+               |          0x59e6821a1217
+               |          0x59e6821ac233
+               |          0x59e68217a9e3
+               |          
+               |--0.53%--0x5e741b4b7c56
+               |          0x5e741b4b9fde
+               |          0x5e741b4c5217
+               |          0x5e741b4d0233
+               |          0x5e741b49e9e3
+               |          
+               |--0.52%--0x5e7be8e71c56
+               |          0x5e7be8e73fde
+               |          0x5e7be8e7f217
+               |          0x5e7be8e8a233
+               |          0x5e7be8e589e3
+               |          
+               |--0.52%--0x643411dc3c56
+               |          0x643411dc5fde
+               |          0x643411dd1217
+               |          0x643411ddc233
+               |          0x643411daa9e3
+               |          
+               |--0.52%--0x64f65a432c56
+               |          0x64f65a434fde
+               |          0x64f65a440217
+               |          0x64f65a44b233
+               |          0x64f65a4199e3
+               |          
+               |--0.52%--0x572c6ef78c56
+               |          0x572c6ef7afde
+               |          0x572c6ef86217
+               |          0x572c6ef91233
+               |          0x572c6ef5f9e3
+               |          
+               |--0.52%--0x61239631fc56
+               |          0x612396321fde
+               |          0x61239632d217
+               |          0x612396338233
+               |          0x6123963069e3
+               |          
+               |--0.51%--0x5b4917f4bc56
+               |          0x5b4917f4dfde
+               |          0x5b4917f59217
+               |          0x5b4917f64233
+               |          0x5b4917f329e3
+               |          
+               |--0.51%--0x5c88bcd77c56
+               |          0x5c88bcd79fde
+               |          0x5c88bcd85217
+               |          0x5c88bcd90233
+               |          0x5c88bcd5e9e3
+               |          
+               |--0.51%--0x5eca1a7e0c56
+               |          0x5eca1a7e2fde
+               |          0x5eca1a7ee217
+               |          0x5eca1a7f9233
+               |          0x5eca1a7c79e3
+               |          
+               |--0.51%--0x58d4ece69c56
+               |          0x58d4ece6bfde
+               |          0x58d4ece77217
+               |          0x58d4ece82233
+               |          0x58d4ece509e3
+               |          
+               |--0.51%--0x64ae8214dc56
+               |          0x64ae8214ffde
+               |          0x64ae8215b217
+               |          0x64ae82166233
+               |          0x64ae821349e3
+               |          
+               |--0.50%--0x5d71fc338c56
+               |          0x5d71fc33afde
+               |          0x5d71fc346217
+               |          0x5d71fc351233
+               |          0x5d71fc31f9e3
+               |          
+                --0.50%--0x6399be2b5c56
+                          0x6399be2b7fde
+                          0x6399be2c3217
+                          0x6399be2ce233
+                          0x6399be29c9e3
+
+    16.25%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6c17
+     4.34%  sqlite3    [unknown]                 [k] 0xffffffffb3a00080
+            |
+            ---0xffffffffb3a00080
+               __internal_syscall_cancel (inlined)
+               __syscall_cancel
+               __libc_pread64 (inlined)
+
+     2.97%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bbc2a
+     2.86%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6bd1
+     2.49%  sqlite3    libc.so.6                 [.] _int_free_merge_chunk
+            |          
+             --2.20%--_int_free_create_chunk (inlined)
+                       _int_free_merge_chunk
+                       _int_free_chunk
+                       sqlite3_free
+
+     1.87%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3BtreePayloadSize
+            |
+            ---sqlite3BtreePayloadSize
+               sqlite3VdbeExec
+               |          
+                --1.74%--sqlite3_step
+
+     1.86%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3VdbeOneByteSerialTypeLen
+            |
+            ---sqlite3VdbeOneByteSerialTypeLen
+               sqlite3VdbeExec
+               sqlite3_step
+
+     1.68%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020a07
+     1.27%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6b3d
+     1.25%  sqlite3    libc.so.6                 [.] __syscall_cancel
+            |          
+            |--0.70%--__internal_syscall_cancel (inlined)
+            |          __syscall_cancel
+            |          __libc_pread64 (inlined)
+            |          
+             --0.55%--__syscall_cancel
+                       __libc_pread64 (inlined)
+
+     1.21%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3BtreeCursorHasMoved
+            |
+            ---sqlite3BtreeCursorHasMoved
+               sqlite3VdbeExec
+               sqlite3_step
+
+     1.19%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3VdbeSerialGet
+            |
+            ---sqlite3VdbeSerialGet
+               sqlite3VdbeExec
+               sqlite3_step
+
+     1.17%  sqlite3    libc.so.6                 [.] __libc_pread
+            |
+            ---__libc_pread64 (inlined)
+
+     1.10%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3BtreeNext
+            |
+            ---sqlite3BtreeNext
+               sqlite3VdbeExec
+               sqlite3_step
+
+     0.99%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6bdc
+     0.71%  head       ld-linux-x86-64.so.2      [.] _dl_relocate_object_no_relro
+            |          
+             --0.58%--elf_machine_rela_relative (inlined)
+                       elf_dynamic_do_Rela (inlined)
+                       _dl_relocate_object_no_relro
+                       _dl_relocate_object
+                       dl_main
+                       _dl_sysdep_start
+                       _dl_start_final (inlined)
+                       _dl_start
+                       _start
+
+     0.68%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3PcacheFetchFinish
+            |
+            ---sqlite3PcacheFetchFinish
+
+     0.65%  sqlite3    ld-linux-x86-64.so.2      [.] _dl_relocate_object_no_relro
+     0.64%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000021d47
+     0.59%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000021d29
+     0.58%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3BtreePayloadFetch
+            |
+            ---sqlite3BtreePayloadFetch
+               sqlite3VdbeExec
+               sqlite3_step
+
+     0.56%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6c49
+     0.56%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000021d56
+     0.54%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000021d3f
+     0.54%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6c2b
+     0.51%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6b36
+     0.46%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6c36
+     0.46%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000021d68
+     0.43%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6b6e
+     0.40%  sqlite3    ld-linux-x86-64.so.2      [.] _dl_lookup_symbol_x
+     0.37%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000aebb0
+     0.37%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6f00
+     0.31%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6b47
+     0.30%  sqlite3    ld-linux-x86-64.so.2      [.] do_lookup_x
+     0.29%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6b0b
+     0.28%  sqlite3    libc.so.6                 [.] pthread_mutex_lock@@GLIBC_2.2.5
+     0.28%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bbc32
+     0.28%  sqlite3    [unknown]                 [k] 0xffffffffb3a00b90
+     0.26%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c0cfe
+     0.26%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020a14
+     0.25%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6b5b
+     0.25%  sqlite3    libc.so.6                 [.] pthread_mutex_unlock@@GLIBC_2.2.5
+     0.23%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020a3c
+     0.22%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6b80
+     0.21%  sqlite3    ld-linux-x86-64.so.2      [.] strcmp
+     0.21%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6ef5
+     0.20%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c65ae
+     0.20%  echo       ld-linux-x86-64.so.2      [.] _dl_relocate_object_no_relro
+     0.19%  head       [unknown]                 [k] 0xffffffffb3a00b90
+     0.19%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020a4e
+     0.19%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c0b7f
+     0.19%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020a35
+     0.19%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6883
+     0.18%  systemd-c  ld-linux-x86-64.so.2      [.] _dl_relocate_object_no_relro
+     0.18%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bbc1f
+     0.17%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020a5b
+     0.17%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000021d64
+     0.17%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000021d5a
+     0.16%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020aa0
+     0.16%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000021d5d
+     0.16%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020a29
+     0.14%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c663b
+     0.14%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3_free
+     0.13%  bash       libc.so.6                 [.] malloc
+     0.13%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3Get4byte
+     0.13%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6bd9
+     0.13%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020a6e
+     0.13%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020aae
+     0.13%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3Select
+     0.13%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bbc27
+     0.13%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bbc10
+     0.13%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3StatusDown
+     0.12%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c0cf0
+     0.12%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c0b95
+     0.12%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020a37
+     0.12%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c661c
+     0.12%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000aebd5
+     0.12%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3OsRead
+     0.12%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000021d4b
+     0.12%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c0bd7
+     0.12%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000aebc1
+     0.11%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020a9f
+     0.11%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000029a6c
+     0.11%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000aec2e
+     0.11%  bash       [unknown]                 [k] 0xffffffffb3a00b90
+     0.11%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020a75
+     0.10%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020a83
+     0.10%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c0ba6
+     0.10%  tr         ld-linux-x86-64.so.2      [.] _dl_relocate_object_no_relro
+     0.10%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6eed
+     0.10%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000aebc3
+     0.10%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020a93
+     0.09%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020a2c
+     0.09%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bd63f
+     0.09%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3_str_vappendf
+     0.09%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6bf7
+     0.09%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bd644
+     0.09%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6c0b
+     0.09%  bash       libc.so.6                 [.] __strcmp_avx2
+     0.09%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000aebb8
+     0.09%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c0bc3
+     0.09%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bbc23
+     0.09%  bash       bash                      [.] bind_variable
+     0.09%  sqlite3    ld-linux-x86-64.so.2      [.] check_match
+     0.09%  bash       bash                      [.] mbschr
+     0.09%  sqlite3    libc.so.6                 [.] _int_free_maybe_trim
+     0.09%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000300b0
+     0.09%  sqlite3    libc.so.6                 [.] __cxa_atexit
+     0.08%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bbc1c
+     0.08%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bd634
+     0.08%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bd594
+     0.08%  bash       bash                      [.] 0x000000000008fa38
+     0.08%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020abc
+     0.08%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000243e2
+     0.08%  bash       bash                      [.] assignment
+     0.08%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3LeaveMutexAndCloseZombie
+     0.08%  sqlite3    libc.so.6                 [.] __sbrk
+     0.08%  sqlite3    libc.so.6                 [.] __strlen_avx2
+     0.08%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000030177
+     0.07%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000300fe
+     0.07%  sqlite3    libc.so.6                 [.] unlink_chunk.isra.0
+     0.07%  bash       bash                      [.] 0x000000000008f661
+     0.07%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bd59b
+     0.07%  sqlite3    libc.so.6                 [.] __strcmp_avx2
+     0.07%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020a18
+     0.07%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000099330
+     0.07%  cat        ld-linux-x86-64.so.2      [.] _dl_relocate_object_no_relro
+     0.07%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000aebc9
+     0.07%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bbc43
+     0.07%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bd5ac
+     0.07%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020a8a
+     0.06%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c659b
+     0.06%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bbc4a
+     0.06%  id         ld-linux-x86-64.so.2      [.] _dl_relocate_object_no_relro
+     0.06%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c65a3
+     0.06%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6c07
+     0.06%  bash       bash                      [.] fmtulong
+     0.06%  sqlite3    libsqlite3.so.0.8.6       [.] 0x000000000003012b
+     0.06%  sqlite3    libsqlite3.so.0.8.6       [.] 0x000000000003009e
+     0.06%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c65fc
+     0.06%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c686a
+     0.06%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c0bbf
+     0.06%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3_mprintf
+     0.06%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c688e
+     0.06%  sqlite3    libsqlite3.so.0.8.6       [.] pthread_mutex_unlock@plt
+     0.06%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3Parser
+     0.06%  seq        ld-linux-x86-64.so.2      [.] _dl_relocate_object_no_relro
+     0.06%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3StrICmp
+     0.06%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020a7c
+     0.05%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000024475
+     0.05%  bash       bash                      [.] hash_search
+     0.05%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c0b9a
+     0.05%  sqlite3    libc.so.6                 [.] __memset_avx2_unaligned_erms
+     0.05%  sqlite3    libc.so.6                 [.] _int_free_chunk
+     0.05%  bash       bash                      [.] sigaddset@plt
+     0.05%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6c00
+     0.05%  sqlite3    libsqlite3.so.0.8.6       [.] 0x000000000002444d
+     0.05%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020a98
+     0.05%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bd5a8
+     0.05%  sqlite3    ld-linux-x86-64.so.2      [.] _dl_cache_libcmp
+     0.05%  bash       libc.so.6                 [.] strlen@plt
+     0.05%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c0bc7
+     0.05%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000030120
+     0.05%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c0cf7
+     0.05%  systemd-c  ld-linux-x86-64.so.2      [.] _dl_lookup_symbol_x
+     0.05%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000023fc8
+     0.05%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3RunParser
+     0.05%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6b66
+     0.04%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000300f7
+     0.04%  sqlite3    libsqlite3.so.0.8.6       [.] 0x000000000003015f
+     0.04%  sqlite3    libc.so.6                 [.] __nss_action_parse
+     0.04%  bash       bash                      [.] yyparse
+     0.04%  sqlite3    libc.so.6                 [.] _IO_doallocbuf
+     0.04%  head       ld-linux-x86-64.so.2      [.] _dl_lookup_symbol_x
+     0.04%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3_mutex_leave
+     0.04%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000029a30
+     0.04%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bd630
+     0.04%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bbc4e
+     0.04%  echo       [unknown]                 [k] 0xffffffffb3a00b90
+     0.04%  cat        [unknown]                 [k] 0xffffffffb3a00b90
+     0.04%  sqlite3    libm.so.6                 [.] __atanh_finite@GLIBC_2.15
+     0.04%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3BtreeBeginTrans
+     0.04%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3VdbeMakeLabel
+     0.04%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000aebba
+     0.04%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000030170
+     0.04%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000029b07
+     0.04%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000aebc7
+     0.04%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6b3a
+     0.04%  head       ld-linux-x86-64.so.2      [.] strcmp
+     0.04%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c0b8b
+     0.04%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bd59f
+     0.04%  sqlite3    libc.so.6                 [.] __fseeko64
+     0.04%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6895
+     0.04%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6f09
+     0.04%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bd5be
+     0.04%  cat        libc.so.6                 [.] _int_malloc
+     0.04%  sqlite3    sqlite3                   [.] 0x0000000000019d04
+     0.04%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000b8e30
+     0.04%  systemd-c  ld-linux-x86-64.so.2      [.] strcmp
+     0.04%  sqlite3    libc.so.6                 [.] getpwuid
+     0.04%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bd597
+     0.03%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000b9950
+     0.03%  sqlite3    libsqlite3.so.0.8.6       [.] 0x000000000002447e
+     0.03%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3_column_text
+     0.03%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020a0a
+     0.03%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000aec1a
+     0.03%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bd596
+     0.03%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000029a88
+     0.03%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6618
+     0.03%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000300ab
+     0.03%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bd590
+     0.03%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000aec1e
+     0.03%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020a00
+     0.03%  bash       ld-linux-x86-64.so.2      [.] check_match
+     0.03%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6c13
+     0.03%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020aab
+     0.03%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000ac960
+     0.03%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000023f68
+     0.03%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000aebd1
+     0.03%  sqlite3    libsqlite3.so.0.8.6       [.] 0x000000000003013d
+     0.03%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3VtabSync
+     0.03%  sqlite3    libc.so.6                 [.] _int_malloc
+     0.03%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000024482
+     0.03%  sqlite3    libsqlite3.so.0.8.6       [.] 0x000000000002446d
+     0.03%  tr         libc.so.6                 [.] _IO_flush_all
+     0.03%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3_initialize
+     0.03%  bash       libc.so.6                 [.] cfree@GLIBC_2.2.5
+     0.03%  seq        ld-linux-x86-64.so.2      [.] do_lookup_x
+     0.03%  sqlite3    ld-linux-x86-64.so.2      [.] _dl_load_cache_lookup
+     0.03%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c65ec
+     0.03%  echo       echo                      [.] 0x000000000030beda
+     0.03%  tr         tr                        [.] 0x00000000001f0696
+     0.03%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6c3f
+     0.03%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bd5f8
+     0.03%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000300a4
+     0.03%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bd64b
+     0.03%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000023fc0
+     0.03%  tr         [unknown]                 [k] 0xffffffffb3a00b90
+     0.03%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3VdbeCheckFk
+     0.02%  systemd-c  ld-linux-x86-64.so.2      [.] _dl_find_object_from_map
+     0.02%  bash       bash                      [.] make_word_list
+     0.02%  sqlite3    libc.so.6                 [.] __wcpncpy_ifunc
+     0.02%  sqlite3    libc.so.6                 [.] malloc
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000aec21
+     0.02%  sqlite3    ld-linux-x86-64.so.2      [.] dl_main
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bd647
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000029a86
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3ExprCompare
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3ExprListCompare
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3ResolveExprNames
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000300b2
+     0.02%  head       libc.so.6                 [.] __getauxval
+     0.02%  systemd-c  libsystemd-shared-259.so  [.] 0x00000000000ac6b0
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000031021
+     0.02%  grep       libc.so.6                 [.] parse_branch
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000001246c5
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000ee7e0
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000118c13
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3BtreeOpen
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000da3fc
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000ae820
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000ee070
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x000000000009935e
+     0.02%  grep       ld-linux-x86-64.so.2      [.] do_lookup_x
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c62d4
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000b997b
+     0.02%  seq        seq                       [.] 0x0000000000156a15
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c688c
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3ExprWalkNoop
+     0.02%  head       ld-linux-x86-64.so.2      [.] check_match
+     0.02%  head       head                      [.] 0x000000000056203f
+     0.02%  sqlite3    ld-linux-x86-64.so.2      [.] _dl_map_object_deps
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000ac974
+     0.02%  sqlite3    libc.so.6                 [.] llseek@GLIBC_2.2.5
+     0.02%  sqlite3    libc.so.6                 [.] _IO_unsave_markers
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000001208d6
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c62c0
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3WhereClauseInit
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3Malloc
+     0.02%  head       head                      [.] 0x000000000052fe0c
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x000000000002445b
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000124592
+     0.02%  head       libc.so.6                 [.] _IO_file_open
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3KeyInfoFromExprList
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6be1
+     0.02%  bash       bash                      [.] make_child
+     0.02%  bash       libc.so.6                 [.] __GI___sigprocmask
+     0.02%  bash       bash                      [.] quote_string_for_globbing
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3WalkExprNN
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6b4f
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6b83
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000029a8e
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bceb0
+     0.02%  echo       echo                      [.] 0x0000000000167828
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000aebbf
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3WhereIsOrdered
+     0.02%  echo       echo                      [.] 0x00000000000fab50
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000aec25
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020a58
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6860
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000ae370
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000ac967
+     0.02%  head       head                      [.] 0x00000000005438bd
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000300b6
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000030174
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000eee5d
+     0.02%  bash       libc.so.6                 [.] _int_free_merge_chunk
+     0.02%  head       head                      [.] 0x00000000003eb42e
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c0df0
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000eab95
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000021d30
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3SelectPrep
+     0.02%  head       head                      [.] 0x000000000030c4e4
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3_aggregate_context
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000029a8f
+     0.02%  tr         tr                        [.] 0x000000000016df09
+     0.02%  sqlite3    ld-linux-x86-64.so.2      [.] _dl_map_object_from_fd
+     0.02%  bash       bash                      [.] unquoted_glob_pattern_p
+     0.02%  head       head                      [.] 0x000000000016067e
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6318
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c62ff
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c62e8
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3_strnicmp
+     0.02%  head       head                      [.] 0x0000000000327ee7
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000aebb5
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000aec31
+     0.02%  head       head                      [.] 0x00000000003073e0
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000ef4c5
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c65e3
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000d24c0
+     0.02%  bash       bash                      [.] 0x00000000000545f4
+     0.02%  bash       bash                      [.] 0x0000000000098002
+     0.02%  grep       libc.so.6                 [.] __memrchr_avx2
+     0.02%  grep       [unknown]                 [k] 0xffffffffb3a00b90
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3KeyInfoAlloc
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3VdbeMemSetStr
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000030127
+     0.02%  head       head                      [.] 0x000000000025494d
+     0.02%  head       libselinux.so.1           [.] 0x0000000000008770
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3Fts3HashInsert
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000123500
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c7864
+     0.02%  bash       bash                      [.] substring
+     0.02%  bash       bash                      [.] 0x000000000004d418
+     0.02%  bash       bash                      [.] 0x000000000006c404
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3WhereSplit
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3WalkSelectExpr
+     0.02%  tr         ld-linux-x86-64.so.2      [.] strcmp
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3_snprintf
+     0.02%  sqlite3    libc.so.6                 [.] _itoa_word
+     0.02%  sqlite3    libtinfo.so.6.6           [.] 0x000000000000e930
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3LookasideUsed
+     0.02%  sqlite3    ld-linux-x86-64.so.2      [.] _dl_check_map_versions
+     0.02%  id         ld-linux-x86-64.so.2      [.] check_match
+     0.02%  sqlite3    libc.so.6                 [.] _IO_file_xsgetn
+     0.02%  sqlite3    ld-linux-x86-64.so.2      [.] strchr
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3Fts3InitAux
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x000000000009d3b4
+     0.02%  sqlite3    libc.so.6                 [.] _IO_file_fopen@@GLIBC_2.2.5
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3VdbeHalt
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6ad6
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c68a9
+     0.02%  sqlite3    libc.so.6                 [.] __nss_readline
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c0cfa
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3FindCollSeq
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020a1b
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000300a0
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6b8b
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000aec13
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000029a83
+     0.02%  sqlite3    sqlite3                   [.] sqlite3_enable_load_extension@plt
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3VdbeMemShallowCopy
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000029b03
+     0.02%  systemd-c  ld-linux-x86-64.so.2      [.] do_lookup_x
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bbc3e
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6b88
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6b7c
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c0bbb
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000023fed
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000300fb
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000aec34
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6c2f
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bbc36
+     0.02%  grep       libc.so.6                 [.] __strcmp_avx2
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3DbNNFreeNN
+     0.02%  sqlite3    ld-linux-x86-64.so.2      [.] _dlfo_sort_mappings
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3BtreeSetCacheSize
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c0bcd
+     0.02%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6c1b
+     0.02%  sqlite3    libc.so.6                 [.] __wcslen_ifunc
+     0.02%  sqlite3    ld-linux-x86-64.so.2      [.] _dl_find_object_init
+     0.01%  sqlite3    ld-linux-x86-64.so.2      [.] __rtld_mutex_init
+     0.01%  sqlite3    ld-linux-x86-64.so.2      [.] __tunable_get_val
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3VdbeReset
+     0.01%  sqlite3    ld-linux-x86-64.so.2      [.] _dl_start
+     0.01%  bash       bash                      [.] builtin_address_internal
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000ad500
+     0.01%  grep       ld-linux-x86-64.so.2      [.] _dl_relocate_object_no_relro
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000b56f8
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3PagerGetExtra
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020a40
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000aec29
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bbc14
+     0.01%  sqlite3    libc.so.6                 [.] cfree@GLIBC_2.2.5
+     0.01%  sqlite3    libc.so.6                 [.] _IO_file_xsputn@@GLIBC_2.2.5
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c0b7b
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020a0d
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000aebbd
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3_step
+     0.01%  sqlite3    libc.so.6                 [.] _IO_file_doallocate
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000024483
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bd63c
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000024414
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3Int64ToText
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6b5f
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x000000000002447b
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6b45
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000024449
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6c45
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000024428
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3PcacheRelease
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020a69
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x000000000010b9a0
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020a04
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x000000000002446a
+     0.01%  sqlite3    libc.so.6                 [.] _IO_fgets
+     0.01%  grep       libc.so.6                 [.] getenv
+     0.01%  bash       bash                      [.] 0x000000000008e480
+     0.01%  sqlite3    libm.so.6                 [.] __sincos_ifunc
+     0.01%  sqlite3    ld-linux-x86-64.so.2      [.] init_cpu_features.constprop.0
+     0.01%  grep       libc.so.6                 [.] __GI___iswalnum
+     0.01%  grep       grep                      [.] 0x00000000000114b9
+     0.01%  systemd-c  [unknown]                 [k] 0xffffffffb3a00b90
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3_finalize
+     0.01%  bash       bash                      [.] 0x000000000008db00
+     0.01%  find       libc.so.6                 [.] __gconv_transform_utf8_internal
+     0.01%  sqlite3    libm.so.6                 [.] __sinh_finite@GLIBC_2.15
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x000000000002443b
+     0.01%  sqlite3    libc.so.6                 [.] time
+     0.01%  head       ld-linux-x86-64.so.2      [.] do_lookup_x
+     0.01%  find       ld-linux-x86-64.so.2      [.] check_match
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000b7960
+     0.01%  sqlite3    ld-linux-x86-64.so.2      [.] _dl_next_ld_env_entry
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000024445
+     0.01%  sqlite3    sqlite3                   [.] 0x0000000000022306
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bbc47
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3BitvecDestroy
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000099334
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3PcacheFetch
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6ae9
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3DbMallocRawNN
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000aebcd
+     0.01%  bash       bash                      [.] execute_command_internal
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000024451
+     0.01%  sqlite3    [unknown]                 [k] 0xffffffffb3a00ef0
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6b82
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6c04
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000243eb
+     0.01%  sqlite3    ld-linux-x86-64.so.2      [.] intel_check_word.constprop.0
+     0.01%  sqlite3    ld-linux-x86-64.so.2      [.] _dl_hwcaps_split_masked
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020aa4
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000024053
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c0b6f
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000024405
+     0.01%  sqlite3    sqlite3                   [.] sqlite3_malloc64@plt
+     0.01%  sqlite3    ld-linux-x86-64.so.2      [.] _dl_lookup_map
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x000000000002405b
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000030358
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000024420
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x000000000002443f
+     0.01%  systemd-c  libm.so.6                 [.] __ceilf_ifunc
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000030135
+     0.01%  sqlite3    sqlite3                   [.] 0x0000000000024074
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000024424
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3PagerUnrefNotNull
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c0b40
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000024432
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bd5fc
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c67b4
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020a20
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000099338
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x000000000003004d
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bd650
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000024463
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000099340
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6bc5
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000029a68
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6f48
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000021d20
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000024436
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6ad1
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c0bae
+     0.01%  sqlite3    libc.so.6                 [.] _IO_fputs
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x000000000002441d
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000023f64
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000aecf0
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c0b9e
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000029a60
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3VdbeMemGrow
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3PagerGet
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6adf
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000024038
+     0.01%  sqlite3    libc.so.6                 [.] _IO_do_write@@GLIBC_2.2.5
+     0.01%  grep       grep                      [.] 0x0000000000020801
+     0.01%  grep       ld-linux-x86-64.so.2      [.] _dl_lookup_symbol_x
+     0.01%  seq        ld-linux-x86-64.so.2      [.] strcmp
+     0.01%  find       libc.so.6                 [.] __strlen_avx2
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000b56f4
+     0.01%  sqlite3    ld-linux-x86-64.so.2      [.] _dl_debug_change_state
+     0.01%  bash       bash                      [.] valid_identifier
+     0.01%  grep       grep                      [.] 0x0000000000014680
+     0.01%  bash       ld-linux-x86-64.so.2      [.] _dl_lookup_map
+     0.01%  sqlite3    ld-linux-x86-64.so.2      [.] init_tls
+     0.01%  bash       bash                      [.] close_buffered_fd
+     0.01%  sqlite3    libc.so.6                 [.] memcpy@@GLIBC_2.14
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3BtreeRollback
+     0.01%  head       ld-linux-x86-64.so.2      [.] _dl_cache_libcmp
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000b5617
+     0.01%  sqlite3    ld-linux-x86-64.so.2      [.] strncmp
+     0.01%  sqlite3    ld-linux-x86-64.so.2      [.] __GI___tunable_set_val
+     0.01%  sqlite3    sqlite3                   [.] 0x000000000003be78
+     0.01%  sqlite3    ld-linux-x86-64.so.2      [.] __minimal_malloc
+     0.01%  grep       grep                      [.] 0x000000000000c3c0
+     0.01%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3_close
+     0.01%  sqlite3    libc.so.6                 [.] strcpy
+     0.01%  sqlite3    sqlite3                   [.] 0x0000000000018eef
+     0.01%  sqlite3    ld-linux-x86-64.so.2      [.] __tls_pre_init_tp
+     0.01%  sqlite3    sqlite3                   [.] 0x000000000002a3ed
+     0.01%  sqlite3    sqlite3                   [.] 0x000000000003c5de
+     0.01%  bash       bash                      [.] 0x0000000000055aee
+     0.01%  xargs      libc.so.6                 [.] _nl_intern_locale_data
+     0.01%  sqlite3    sqlite3                   [.] fflush@plt
+     0.01%  bash       libc.so.6                 [.] __errno_location
+     0.01%  sqlite3    ld-linux-x86-64.so.2      [.] update_active.constprop.0
+     0.01%  bash       bash                      [.] duplicate_buffered_stream
+     0.01%  sqlite3    ld-linux-x86-64.so.2      [.] _dl_name_match_p
+     0.01%  sqlite3    sqlite3                   [.] 0x000000000003121e
+     0.01%  sqlite3    sqlite3                   [.] 0x00000000000312b8
+     0.00%  bash       bash                      [.] 0x000000000004e2f0
+     0.00%  bash       bash                      [.] reset_terminating_signals
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3VdbeDelete
+     0.00%  sqlite3    sqlite3                   [.] sqlite3_close@plt
+     0.00%  sqlite3    libc.so.6                 [.] _IO_file_write@@GLIBC_2.2.5
+     0.00%  sqlite3    ld-linux-x86-64.so.2      [.] __GI___sigsetjmp
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000aebb4
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000131170
+     0.00%  sqlite3    ld-linux-x86-64.so.2      [.] __minimal_calloc
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bc5f0
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3OsUnlock
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000029a8c
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c0c27
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6b78
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3_result_int64
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000b7b40
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bd250
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000301f0
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6730
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3VdbeMemMakeWriteable
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000030053
+     0.00%  sqlite3    sqlite3                   [.] 0x00000000000222d5
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000021d45
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3PagerWalCallback
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c673b
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6c33
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000029a7f
+     0.00%  grep       ld-linux-x86-64.so.2      [.] _dl_load_cache_lookup
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000029a3e
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3ValueText
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3PagerFilename
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000023f74
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3VdbeMemStringify
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c08d0
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c673e
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6ad0
+     0.00%  sqlite3    libc.so.6                 [.] _IO_file_stat
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c0df4
+     0.00%  run-parts  libc.so.6                 [.] re_dfa_add_node
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3VdbeFreeCursorNN
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3MemoryBarrier
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000024030
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bceb1
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000243c4
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000020a30
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3BtreeTxnState
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000aec3d
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6b6a
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000029a8a
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000029a62
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000030081
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x000000000010b9a8
+     0.00%  sqlite3    libc.so.6                 [.] __mempcpy_avx_unaligned_erms
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] malloc@plt
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3_column_name
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c0b46
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x000000000002403f
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000024477
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000029ae0
+     0.00%  sqlite3    libc.so.6                 [.] _IO_default_xsputn
+     0.00%  sqlite3    ld-linux-x86-64.so.2      [.] _dl_map_new_object
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000aecf4
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c0ba1
+     0.00%  sqlite3    sqlite3                   [.] 0x0000000000022325
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6b8e
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000029a4e
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3StatusHighwater
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3BtreeEnter
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6b4b
+     0.00%  sqlite3    sqlite3                   [.] 0x0000000000018dab
+     0.00%  find       ld-linux-x86-64.so.2      [.] strcmp
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000024063
+     0.00%  sqlite3    sqlite3                   [.] 0x0000000000023081
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3_column_count
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000024409
+     0.00%  sqlite3    sqlite3                   [.] 0x0000000000023c57
+     0.00%  sqlite3    ld-linux-x86-64.so.2      [.] _dl_add_to_namespace_list
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c0b92
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000aebc6
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000029a24
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6b00
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000030110
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c67a0
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6bc9
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6be5
+     0.00%  run-parts  libc.so.6                 [.] puts
+     0.00%  sqlite3    sqlite3                   [.] sqlite3_column_type@plt
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000029a2c
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c67ac
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000029aa0
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6734
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6adc
+     0.00%  id         ld-linux-x86-64.so.2      [.] _dl_cache_libcmp
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000302d0
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000c6c0f
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3_malloc64
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bd5b6
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000030149
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] sqlite3StatusUp
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000029ac0
+     0.00%  sqlite3    ld-linux-x86-64.so.2      [.] __libc_scratch_buffer_set_array_size
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x00000000000bd61f
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000030239
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000024411
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000024480
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000029a70
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x0000000000030118
+     0.00%  echo       ld-linux-x86-64.so.2      [.] do_lookup_x
+     0.00%  systemd-c  ld-linux-x86-64.so.2      [.] _dl_check_map_versions
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x000000000003035c
+     0.00%  bash       bash                      [.] strvec_from_word_list
+     0.00%  sqlite3    ld-linux-x86-64.so.2      [.] _dl_new_object
+     0.00%  sqlite3    ld-linux-x86-64.so.2      [.] _dl_map_object
+     0.00%  sqlite3    libsqlite3.so.0.8.6       [.] 0x000000000002442c
+     0.00%  echo       ld-linux-x86-64.so.2      [.] _dl_map_object_from_fd
+     0.00%  bash       libc.so.6                 [.] __GI___ioctl
+     0.00%  grep       ld-linux-x86-64.so.2      [.] check_match
+     0.00%  run-parts  ld-linux-x86-64.so.2      [.] check_match
+     0.00%  sqlite3    ld-linux-x86-64.so.2      [.] handle_intel.constprop.0
+     0.00%  sqlite3    ld-linux-x86-64.so.2      [.] __GI___open64_nocancel
+     0.00%  grep       ld-linux-x86-64.so.2      [.] dl_main
+     0.00%  sqlite3    ld-linux-x86-64.so.2      [.] _dl_sysdep_start
+     0.00%  seq        ld-linux-x86-64.so.2      [.] _dl_next_ld_env_entry
+     0.00%  bash       libtinfo.so.6.6           [.] 0x000000000000e8fb
+     0.00%  sqlite3    ld-linux-x86-64.so.2      [.] _dl_hwcaps_subdirs_active
+     0.00%  find       libm.so.6                 [.] __sinf_ifunc
+     0.00%  bash       libc.so.6                 [.] __syscall_cancel
+     0.00%  sqlite3    ld-linux-x86-64.so.2      [.] strlen
+     0.00%  bash       libc.so.6                 [.] __GI___fflush_unlocked
+     0.00%  bash       libc.so.6                 [.] __GI___fileno
+     0.00%  bash       bash                      [.] 0x000000000009f19d
+     0.00%  sqlite3    ld-linux-x86-64.so.2      [.] _dl_sysdep_parse_arguments
+     0.00%  find       ld-linux-x86-64.so.2      [.] _dl_lookup_symbol_x
+     0.00%  head       libm.so.6                 [.] __asin_finite@GLIBC_2.15
+     0.00%  grep       ld-linux-x86-64.so.2      [.] _dl_hwcaps_split_masked
+     0.00%  bash       bash                      [.] 0x00000000000c09f7
+     0.00%  grep       ld-linux-x86-64.so.2      [.] _dl_map_object_from_fd
+     0.00%  bash       libc.so.6                 [.] __ctype_get_mb_cur_max
+     0.00%  bash       libc.so.6                 [.] __strlen_avx2
+     0.00%  bash       bash                      [.] change_flag
+     0.00%  bash       [unknown]                 [k] 0xffffffffb3a00080
+     0.00%  sqlite3    ld-linux-x86-64.so.2      [.] get_common_indices.constprop.0
+     0.00%  bash       bash                      [.] set_shellopts
+     0.00%  head       libm.so.6                 [.] __roundeven_ifunc
+     0.00%  bash       libc.so.6                 [.] __strcpy_chk
+     0.00%  bash       bash                      [.] wait_for
+     0.00%  find       ld-linux-x86-64.so.2      [.] _dl_check_map_versions
+     0.00%  bash       bash                      [.] 0x000000000005c35b
+     0.00%  grep       ld-linux-x86-64.so.2      [.] _dl_count_modids
+     0.00%  bash       bash                      [.] 0x00000000000c19cc
+     0.00%  bash       bash                      [.] internal_strmatch
+     0.00%  grep       ld-linux-x86-64.so.2      [.] strcmp
+     0.00%  head       libm.so.6                 [.] __sin_ifunc
+     0.00%  find       ld-linux-x86-64.so.2      [.] _dl_cache_libcmp
+     0.00%  bash       bash                      [.] open@plt
+     0.00%  bash       bash                      [.] 0x0000000000078ced
+     0.00%  grep       ld-linux-x86-64.so.2      [.] _dl_check_map_versions
+     0.00%  bash       bash                      [.] string_list_internal
+     0.00%  bash       bash                      [.] 0x0000000000079550
+     0.00%  bash       bash                      [.] 0x00000000000c4cab
+     0.00%  bash       libc.so.6                 [.] _int_malloc
+     0.00%  grep       ld-linux-x86-64.so.2      [.] _dl_cache_libcmp
+     0.00%  systemd-c  ld-linux-x86-64.so.2      [.] dl_main
+     0.00%  bash       libc.so.6                 [.] __GI___libc_open
+     0.00%  systemd-c  ld-linux-x86-64.so.2      [.] _dl_lookup_map
+     0.00%  bash       bash                      [.] mbsmbchar
+     0.00%  bash       bash                      [.] redirection_expand
+     0.00%  bash       libc.so.6                 [.] __memmove_avx_unaligned_erms
+     0.00%  bash       bash                      [.] 0x0000000000079575
+     0.00%  bash       bash                      [.] 0x00000000000e3f3f
+     0.00%  cat        ld-linux-x86-64.so.2      [.] __GI___tunable_set_val
+     0.00%  bash       bash                      [.] sigemptyset@plt
+     0.00%  bash       bash                      [.] 0x000000000005c2a0
+     0.00%  head       ld-linux-x86-64.so.2      [.] _dl_check_map_versions
+     0.00%  bash       bash                      [.] 0x00000000000e3d20
+     0.00%  bash       bash                      [.] 0x00000000000e3c59
+     0.00%  bash       bash                      [.] default_tty_job_signals
+     0.00%  head       libm.so.6                 [.] powf@@GLIBC_2.27
+     0.00%  head       ld-linux-x86-64.so.2      [.] _dl_map_object_from_fd
+     0.00%  head       ld-linux-x86-64.so.2      [.] dl_main
+     0.00%  head       ld-linux-x86-64.so.2      [.] _dl_load_cache_lookup
+     0.00%  head       libc.so.6                 [.] memset
+     0.00%  bash       libc.so.6                 [.] __ctype_b_loc
+     0.00%  bash       bash                      [.] setifs
+     0.00%  bash       bash                      [.] 0x00000000000cb276
+     0.00%  bash       bash                      [.] array_create_element
+     0.00%  bash       libc.so.6                 [.] __run_postfork_handlers
+     0.00%  grep       ld-linux-x86-64.so.2      [.] intel_check_word.constprop.0
+     0.00%  bash       bash                      [.] 0x000000000005b847
+     0.00%  head       ld-linux-x86-64.so.2      [.] __minimal_malloc
+     0.00%  grep       ld-linux-x86-64.so.2      [.] __GI___tunables_init
+     0.00%  find       [unknown]                 [k] 0xffffffffb3a00b90
+     0.00%  bash       bash                      [.] 0x000000000008fa6e
+     0.00%  bash       ld-linux-x86-64.so.2      [.] init_cpu_features.constprop.0
+     0.00%  systemd-c  ld-linux-x86-64.so.2      [.] init_cpu_features.constprop.0
+     0.00%  grep       ld-linux-x86-64.so.2      [.] _dl_start
+     0.00%  bash       bash                      [.] show_name_attributes
+     0.00%  find       ld-linux-x86-64.so.2      [.] _dl_load_cache_lookup
+     0.00%  grep       ld-linux-x86-64.so.2      [.] handle_intel.constprop.0
+     0.00%  bash       bash                      [.] 0x00000000000cf627
+     0.00%  systemd-c  ld-linux-x86-64.so.2      [.] memmove
+     0.00%  bash       bash                      [.] 0x0000000000071729
+     0.00%  echo       ld-linux-x86-64.so.2      [.] _dl_lookup_map
+     0.00%  bash       bash                      [.] 0x0000000000079390
+     0.00%  bash       bash                      [.] 0x0000000000071884
+     0.00%  tr         ld-linux-x86-64.so.2      [.] _dl_cache_libcmp
+     0.00%  tr         ld-linux-x86-64.so.2      [.] _dl_lookup_symbol_x
+     0.00%  bash       bash                      [.] 0x00000000000792ef
+     0.00%  grep       ld-linux-x86-64.so.2      [.] _dl_map_object_deps
+     0.00%  bash       bash                      [.] 0x000000000005ad80
+     0.00%  bash       bash                      [.] alloc_word_desc
+     0.00%  bash       bash                      [.] coproc_pidchk
+     0.00%  bash       bash                      [.] dequote_escapes
+     0.00%  bash       bash                      [.] list_string
+     0.00%  bash       bash                      [.] 0x0000000000068992
+     0.00%  bash       bash                      [.] 0x000000000007167e
+     0.00%  bash       bash                      [.] 0x000000000009a361
+     0.00%  bash       ld-linux-x86-64.so.2      [.] _dl_start
+     0.00%  bash       libc.so.6                 [.] __getpid
+     0.00%  find       ld-linux-x86-64.so.2      [.] _dl_process_pt_gnu_property
+     0.00%  head       ld-linux-x86-64.so.2      [.] intel_check_word.constprop.0
+     0.00%  tr         ld-linux-x86-64.so.2      [.] _dl_load_cache_lookup
+     0.00%  xargs      libc.so.6                 [.] __printf_buffer
+     0.00%  bash       libc.so.6                 [.] __libc_malloc2
+     0.00%  echo       ld-linux-x86-64.so.2      [.] _dl_cache_libcmp
+     0.00%  bash       bash                      [.] copy_word_list
+     0.00%  grep       ld-linux-x86-64.so.2      [.] __GI___tunable_set_val
+     0.00%  bash       bash                      [.] describe_command
+     0.00%  bash       bash                      [.] 0x000000000006a5e4
+     0.00%  bash       bash                      [.] extract_colon_unit
+     0.00%  bash       bash                      [.] remember_args
+     0.00%  bash       bash                      [.] 0x0000000000038176
+     0.00%  bash       bash                      [.] 0x00000000000382c8
+     0.00%  bash       bash                      [.] 0x000000000003845e
+     0.00%  bash       bash                      [.] 0x000000000003b79d
+     0.00%  bash       bash                      [.] 0x000000000005d434
+     0.00%  bash       bash                      [.] 0x000000000005d880
+     0.00%  bash       bash                      [.] 0x0000000000066f11
+     0.00%  bash       bash                      [.] 0x0000000000068a9a
+     0.00%  bash       bash                      [.] 0x00000000000694c7
+     0.00%  bash       bash                      [.] 0x00000000000694cf
+     0.00%  bash       bash                      [.] 0x000000000006a5d0
+     0.00%  bash       bash                      [.] 0x000000000008e83e
+     0.00%  bash       bash                      [.] 0x000000000008f022
+     0.00%  bash       bash                      [.] 0x000000000009636a
+     0.00%  bash       bash                      [.] 0x000000000009a35b
+     0.00%  bash       bash                      [.] 0x000000000009a3c0
+     0.00%  bash       bash                      [.] 0x000000000009c841
+     0.00%  bash       bash                      [.] 0x00000000000bf330
+     0.00%  bash       bash                      [.] 0x00000000000c0a4f
+     0.00%  bash       bash                      [.] 0x00000000000cf610
+     0.00%  bash       bash                      [.] 0x00000000000cf61f
+     0.00%  bash       bash                      [.] 0x00000000000e3c50
+     0.00%  bash       ld-linux-x86-64.so.2      [.] _dl_sysdep_parse_arguments
+     0.00%  bash       libc.so.6                 [.] pthread_sigmask@GLIBC_2.2.5
+     0.00%  bash       libc.so.6                 [.] sigemptyset
+     0.00%  echo       ld-linux-x86-64.so.2      [.] __minimal_malloc
+     0.00%  echo       ld-linux-x86-64.so.2      [.] _dl_handle_execstack_tunable
+     0.00%  echo       ld-linux-x86-64.so.2      [.] _dl_load_cache_lookup
+     0.00%  echo       ld-linux-x86-64.so.2      [.] _dl_process_pt_gnu_property
+     0.00%  echo       ld-linux-x86-64.so.2      [.] handle_intel.constprop.0
+     0.00%  find       ld-linux-x86-64.so.2      [.] _dl_add_to_namespace_list
+     0.00%  find       ld-linux-x86-64.so.2      [.] _dl_catch_exception
+     0.00%  find       ld-linux-x86-64.so.2      [.] do_lookup_x
+     0.00%  grep       ld-linux-x86-64.so.2      [.] init_cpu_features.constprop.0
+     0.00%  systemd-c  ld-linux-x86-64.so.2      [.] __minimal_malloc
+     0.00%  xargs      [unknown]                 [k] 0xffffffffb3a00b90
+     0.00%  head       ld-linux-x86-64.so.2      [.] _dl_catch_exception
+
+
+#
+# (Cannot load tips.txt file, please install perf!)
+#

@@ -1,0 +1,10 @@
+
+ Performance counter stats for 'bash -lc for i in $(seq 1 20); do sqlite3 "test.db" < "queries/q1_count_status_500.sql" > /dev/null; done' (3 runs):
+
+         5,445,451      cache-references:u                                                      ( +-  0.37% )
+         1,066,921      cache-misses:u                                                          ( +-  5.18% )
+               125      context-switches                                                        ( +-  0.27% )
+            27,516      page-faults                                                             ( +-  0.07% )
+
+       0.216044362 +- 0.002817207 seconds time elapsed  ( +-  1.30% )
+

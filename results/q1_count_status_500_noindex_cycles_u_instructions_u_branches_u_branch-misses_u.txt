@@ -1,0 +1,10 @@
+
+ Performance counter stats for 'bash -lc for i in $(seq 1 20); do sqlite3 "test.db" < "queries/q1_count_status_500.sql" > /dev/null; done' (3 runs):
+
+     3,781,741,833      cycles:u                                                                ( +-  1.19% )
+     8,950,302,828      instructions:u                                                          ( +-  0.00% )
+     1,652,704,787      branches:u                                                              ( +-  0.00% )
+         6,509,083      branch-misses:u                                                         ( +-  1.55% )
+
+       2.661909637 +- 0.076394445 seconds time elapsed  ( +-  2.87% )
+

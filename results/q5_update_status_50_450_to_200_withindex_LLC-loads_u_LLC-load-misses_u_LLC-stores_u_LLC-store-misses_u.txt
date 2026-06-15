@@ -1,0 +1,10 @@
+
+ Performance counter stats for 'bash -lc for i in $(seq 1 20); do sqlite3 "test.db" < "queries/q5_update_status_50_450_to_200.sql" > /dev/null; done' (3 runs):
+
+           709,459      LLC-loads:u                                                             ( +-  7.61% )  (50.36%)
+           206,280      LLC-load-misses:u                                                       ( +-  8.62% )  (49.89%)
+           236,410      LLC-stores:u                                                            ( +-  4.93% )  (50.54%)
+            85,700      LLC-store-misses:u                                                      ( +- 11.02% )  (51.02%)
+
+       1.837093714 +- 0.013083364 seconds time elapsed  ( +-  0.71% )
+

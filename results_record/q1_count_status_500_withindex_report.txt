@@ -1,0 +1,795 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 691  of event 'cache-misses:u'
+# Event count (approx.): 2403753
+#
+# Overhead  Command       Shared Object         Symbol                               
+# ........  ............  ....................  .....................................
+#
+     8.33%  head          ld-linux-x86-64.so.2  [.] _dl_relocate_object_no_relro
+            |          
+            |--6.10%--elf_machine_rela_relative (inlined)
+            |          elf_dynamic_do_Rela (inlined)
+            |          _dl_relocate_object_no_relro
+            |          _dl_relocate_object
+            |          dl_main
+            |          _dl_sysdep_start
+            |          _dl_start_final (inlined)
+            |          _dl_start
+            |          _start
+            |          
+             --2.23%--elf_dynamic_do_Rela (inlined)
+                       _dl_relocate_object_no_relro
+                       _dl_relocate_object
+                       dl_main
+                       _dl_sysdep_start
+                       _dl_start_final (inlined)
+                       _dl_start
+                       _start
+
+     5.46%  sqlite3       ld-linux-x86-64.so.2  [.] _dl_relocate_object_no_relro
+            |          
+            |--2.88%--elf_machine_rela_relative (inlined)
+            |          elf_dynamic_do_Rela (inlined)
+            |          _dl_relocate_object_no_relro
+            |          _dl_relocate_object
+            |          dl_main
+            |          _dl_sysdep_start
+            |          _dl_start_final (inlined)
+            |          _dl_start
+            |          _start
+            |          
+             --2.22%--elf_dynamic_do_Rela (inlined)
+                       _dl_relocate_object_no_relro
+                       _dl_relocate_object
+                       dl_main
+                       _dl_sysdep_start
+                       _dl_start_final (inlined)
+                       _dl_start
+                       _start
+
+     2.82%  sqlite3       ld-linux-x86-64.so.2  [.] _dl_lookup_symbol_x
+            |          
+            |--2.31%--_dl_lookup_symbol_x
+            |          resolve_map (inlined)
+            |          elf_machine_rela (inlined)
+            |          elf_dynamic_do_Rela (inlined)
+            |          _dl_relocate_object_no_relro
+            |          _dl_relocate_object
+            |          dl_main
+            |          _dl_sysdep_start
+            |          _dl_start_final (inlined)
+            |          _dl_start
+            |          _start
+            |          
+             --0.51%--_dl_new_hash (inlined)
+                       _dl_lookup_symbol_x
+                       resolve_map (inlined)
+                       elf_machine_rela (inlined)
+                       elf_dynamic_do_Rela (inlined)
+                       _dl_relocate_object_no_relro
+                       _dl_relocate_object
+                       dl_main
+                       _dl_sysdep_start
+                       _dl_start_final (inlined)
+                       _dl_start
+                       _start
+
+     2.82%  sqlite3       ld-linux-x86-64.so.2  [.] do_lookup_x
+            |
+            ---do_lookup_x
+               _dl_lookup_symbol_x
+               resolve_map (inlined)
+               elf_machine_rela (inlined)
+               elf_dynamic_do_Rela (inlined)
+               _dl_relocate_object_no_relro
+               _dl_relocate_object
+               dl_main
+               _dl_sysdep_start
+               _dl_start_final (inlined)
+               _dl_start
+               _start
+
+     2.29%  sqlite3       ld-linux-x86-64.so.2  [.] strcmp
+            |
+            ---strcmp
+               |          
+                --2.26%--check_match
+                          |          
+                           --1.78%--do_lookup_x
+                                     _dl_lookup_symbol_x
+                                     resolve_map (inlined)
+                                     elf_machine_rela (inlined)
+                                     elf_dynamic_do_Rela (inlined)
+                                     _dl_relocate_object_no_relro
+                                     _dl_relocate_object
+                                     dl_main
+                                     _dl_sysdep_start
+                                     _dl_start_final (inlined)
+                                     _dl_start
+                                     _start
+
+     2.02%  sqlite3       [unknown]             [k] 0xffffffffb3a00b90
+            |
+            ---0xffffffffb3a00b90
+               |          
+                --1.02%--elf_machine_rela_relative (inlined)
+                          elf_dynamic_do_Rela (inlined)
+                          _dl_relocate_object_no_relro
+                          _dl_relocate_object
+                          dl_main
+                          _dl_sysdep_start
+                          _dl_start_final (inlined)
+                          _dl_start
+                          _start
+
+     1.92%  sqlite3       ld-linux-x86-64.so.2  [.] check_match
+            |
+            ---check_match
+               do_lookup_x
+               _dl_lookup_symbol_x
+               resolve_map (inlined)
+               elf_machine_rela (inlined)
+               elf_dynamic_do_Rela (inlined)
+               _dl_relocate_object_no_relro
+               _dl_relocate_object
+               dl_main
+               _dl_sysdep_start
+               _dl_start_final (inlined)
+               _dl_start
+               _start
+
+     1.84%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3Parser
+            |
+            ---sqlite3Parser
+               sqlite3RunParser
+
+     1.79%  echo          ld-linux-x86-64.so.2  [.] _dl_relocate_object_no_relro
+            |          
+             --1.52%--elf_machine_rela_relative (inlined)
+                       elf_dynamic_do_Rela (inlined)
+                       _dl_relocate_object_no_relro
+                       _dl_relocate_object
+                       dl_main
+                       _dl_sysdep_start
+                       _dl_start_final (inlined)
+                       _dl_start
+                       _start
+
+     1.68%  head          [unknown]             [k] 0xffffffffb3a00b90
+            |
+            ---0xffffffffb3a00b90
+               |          
+                --1.67%--elf_machine_rela_relative (inlined)
+                          elf_dynamic_do_Rela (inlined)
+                          _dl_relocate_object_no_relro
+                          _dl_relocate_object
+                          dl_main
+                          _dl_sysdep_start
+                          _dl_start_final (inlined)
+                          _dl_start
+                          _start
+
+     1.32%  cat           ld-linux-x86-64.so.2  [.] _dl_relocate_object_no_relro
+            |          
+             --0.86%--elf_machine_rela_relative (inlined)
+                       elf_dynamic_do_Rela (inlined)
+                       _dl_relocate_object_no_relro
+                       _dl_relocate_object
+                       dl_main
+                       _dl_sysdep_start
+                       _dl_start_final (inlined)
+                       _dl_start
+                       _start
+
+     1.17%  systemd-cat   [unknown]             [k] 0xffffffffb3a00b90
+            |
+            ---0xffffffffb3a00b90
+               |          
+                --0.95%--elf_machine_rela_relative (inlined)
+                          elf_dynamic_do_Rela (inlined)
+                          _dl_relocate_object_no_relro
+                          _dl_relocate_object
+                          dl_main
+                          _dl_sysdep_start
+                          _dl_start_final (inlined)
+                          _dl_start
+                          _start
+
+     1.15%  bash          libc.so.6             [.] sigemptyset
+            |
+            ---sigemptyset
+               |          
+                --0.75%--wait_for
+                          |          
+                           --0.56%--command_substitute
+                                     0x63536c3196e7
+                                     0x63536c31243d
+                                     0x63536c31266c
+                                     0x63536c31b363
+                                     0x63536c31c0c2
+                                     0x63536c2d8fac
+                                     execute_command_internal
+                                     execute_command_internal
+                                     execute_command_internal
+                                     0x63536c2eb802
+                                     0x63536c2d987a
+                                     execute_command_internal
+                                     execute_command
+                                     execute_command_internal
+                                     execute_command
+                                     execute_command_internal
+                                     execute_command
+                                     execute_command_internal
+                                     execute_command
+                                     execute_command_internal
+                                     execute_command
+                                     execute_command_internal
+                                     execute_command
+                                     execute_command_internal
+                                     execute_command
+                                     execute_command_internal
+                                     parse_and_execute
+                                     0x63536c352a38
+                                     source_file
+                                     source_builtin
+                                     0x63536c2d790c
+                                     0x63536c2d9576
+                                     execute_command_internal
+                                     parse_and_execute
+                                     0x63536c352a38
+
+     1.15%  tr            ld-linux-x86-64.so.2  [.] _dl_relocate_object_no_relro
+            |          
+             --1.11%--elf_machine_rela_relative (inlined)
+                       elf_dynamic_do_Rela (inlined)
+                       _dl_relocate_object_no_relro
+                       _dl_relocate_object
+                       dl_main
+                       _dl_sysdep_start
+                       _dl_start_final (inlined)
+                       _dl_start
+                       _start
+
+     1.02%  sqlite3       ld-linux-x86-64.so.2  [.] _dl_cache_libcmp
+            |
+            ---_dl_cache_libcmp
+               search_cache (inlined)
+               _dl_load_cache_lookup
+               _dl_map_new_object
+               openaux
+               _dl_catch_exception
+               _dl_map_object_deps
+               dl_main
+               _dl_sysdep_start
+               _dl_start_final (inlined)
+               _dl_start
+               _start
+
+     0.95%  systemd-cat   ld-linux-x86-64.so.2  [.] _dl_relocate_object_no_relro
+            |          
+             --0.59%--elf_machine_rela_relative (inlined)
+                       elf_dynamic_do_Rela (inlined)
+                       _dl_relocate_object_no_relro
+                       _dl_relocate_object
+                       dl_main
+                       _dl_sysdep_start
+                       _dl_start_final (inlined)
+                       _dl_start
+                       _start
+
+     0.90%  bash          bash                  [.] builtin_address_internal
+            |
+            ---builtin_address_internal
+               0x63536c2d8e47
+               execute_command_internal
+               |          
+                --0.90%--execute_command
+                          execute_command_internal
+                          parse_and_execute
+                          0x63536c2bb22a
+                          main
+                          __libc_start_call_main
+                          __libc_start_main_impl (inlined)
+                          _start
+
+     0.82%  systemd-cat   ld-linux-x86-64.so.2  [.] _dl_lookup_symbol_x
+     0.75%  id            ld-linux-x86-64.so.2  [.] _dl_relocate_object_no_relro
+            |
+            ---elf_machine_rela_relative (inlined)
+               elf_dynamic_do_Rela (inlined)
+               _dl_relocate_object_no_relro
+               _dl_relocate_object
+               dl_main
+               _dl_sysdep_start
+               _dl_start_final (inlined)
+               _dl_start
+               _start
+
+     0.75%  bash          libc.so.6             [.] __syscall_cancel
+     0.71%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3_str_vappendf
+            |
+            ---sqlite3_str_vappendf
+
+     0.70%  bash          libc.so.6             [.] __strcmp_avx2
+            |
+            ---__strcmp_avx2
+               |          
+                --0.51%--0x63536c312d86
+                          0x63536c31b363
+                          0x63536c31c0c2
+                          0x63536c2d8fac
+                          execute_command_internal
+                          execute_command
+                          execute_command_internal
+                          parse_and_execute
+                          0x63536c2bb22a
+                          main
+                          __libc_start_call_main
+                          __libc_start_main_impl (inlined)
+                          _start
+
+     0.69%  sqlite3       libsqlite3.so.0.8.6   [.] 0x00000000000ad6c0
+     0.68%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3ExprCodeGetColumn
+            |
+            ---sqlite3ExprCodeGetColumn
+               sqlite3ExprCodeTarget
+               sqlite3ExprCodeExprList
+
+     0.67%  head          ld-linux-x86-64.so.2  [.] strcmp
+            |
+            ---strcmp
+               check_match
+               do_lookup_x
+               _dl_lookup_symbol_x
+               resolve_map (inlined)
+               elf_machine_rela (inlined)
+               elf_dynamic_do_Rela (inlined)
+               _dl_relocate_object_no_relro
+               _dl_relocate_object
+               dl_main
+               _dl_sysdep_start
+               _dl_start_final (inlined)
+               _dl_start
+               _start
+
+     0.65%  head          libc.so.6             [.] __vfscanf_internal
+     0.65%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3VdbeExec
+            |
+            ---sqlite3VdbeExec
+               sqlite3_step
+
+     0.63%  sqlite3       sqlite3               [.] 0x000000000003121e
+     0.62%  systemd-cat   ld-linux-x86-64.so.2  [.] strcmp
+            |
+            ---strcmp
+               check_match
+               do_lookup_x
+               _dl_lookup_symbol_x
+               resolve_map (inlined)
+               elf_machine_rela (inlined)
+               elf_dynamic_do_Rela (inlined)
+               _dl_relocate_object_no_relro
+               _dl_relocate_object
+               dl_main
+               _dl_sysdep_start
+               _dl_start_final (inlined)
+               _dl_start
+               _start
+
+     0.59%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3ExprCompare
+            |
+            ---sqlite3ExprCompare
+
+     0.55%  bash          bash                  [.] yyparse
+            |
+            ---yyparse
+               parse_command
+               parse_string
+               xparse_dolparen
+               0x63536c302258
+               0x63536c3125ad
+               0x63536c31b363
+               0x63536c31c0c2
+               0x63536c2d8fac
+               execute_command_internal
+               execute_command_internal
+
+     0.54%  sqlite3       libc.so.6             [.] _IO_file_open
+            |
+            ---_IO_file_open
+               _IO_new_file_fopen (inlined)
+               __fopen_internal (inlined)
+               _IO_new_fopen (inlined)
+               0x64ac1f29e5bd
+               0x64ac1f2a09ed
+               0x64ac1f28093b
+               __libc_start_call_main
+               __libc_start_main_impl (inlined)
+               0x64ac1f281d24
+
+     0.54%  sqlite3       libsqlite3.so.0.8.6   [.] 0x00000000000c7864
+            |
+            ---0x7e239a312864
+               0x7e239a312d0e
+               sqlite3_prepare_v2
+               0x5c79c8412d44
+               0x5c79c841e217
+               0x5c79c8429233
+               0x5c79c83f79e3
+
+     0.52%  sqlite3       libc.so.6             [.] _int_malloc
+     0.51%  bash          bash                  [.] 0x0000000000097398
+            |
+            ---0x63536c31b398
+               0x63536c31c0c2
+               0x63536c2d8fac
+               execute_command_internal
+               execute_command
+               execute_command_internal
+               parse_and_execute
+               0x63536c2bb22a
+               main
+               __libc_start_call_main
+               __libc_start_main_impl (inlined)
+               _start
+
+     0.51%  grep          grep                  [.] 0x00000000000128f0
+            |
+            ---0x5cfa372098f0
+               0x5cfa371fd41d
+               __libc_start_call_main
+               __libc_start_main_impl (inlined)
+               0x5cfa371fe434
+
+     0.51%  sqlite3       libc.so.6             [.] __strlen_avx2
+            |
+            ---__strlen_avx2
+
+     0.50%  seq           ld-linux-x86-64.so.2  [.] _dl_relocate_object_no_relro
+     0.49%  tr            libc.so.6             [.] read
+     0.49%  sqlite3       libc.so.6             [.] strlen@plt
+     0.48%  sqlite3       libc.so.6             [.] _IO_file_doallocate
+     0.47%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3Select
+     0.46%  head          head                  [.] 0x000000000031a340
+     0.44%  grep          ld-linux-x86-64.so.2  [.] _dl_relocate_object_no_relro
+     0.43%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3ExprCodeTarget
+     0.42%  sqlite3       ld-linux-x86-64.so.2  [.] _dl_fini
+     0.42%  bash          libc.so.6             [.] __restore_rt
+     0.42%  sqlite3       ld-linux-x86-64.so.2  [.] _dl_load_cache_lookup
+     0.42%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3LeaveMutexAndCloseZombie
+     0.40%  bash          bash                  [.] 0x00000000000541f2
+     0.40%  grep          libc.so.6             [.] _nl_postload_ctype
+     0.40%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3GetToken
+     0.39%  bash          bash                  [.] hash_search
+     0.39%  sqlite3       libc.so.6             [.] strlen
+     0.38%  bash          libc.so.6             [.] __strchr_avx2
+     0.38%  bash          libc.so.6             [.] _int_free_merge_chunk
+     0.38%  bash          libc.so.6             [.] pthread_rwlock_rdlock@GLIBC_2.2.5
+     0.38%  grep          grep                  [.] 0x000000000000d503
+     0.38%  grep          grep                  [.] 0x0000000000018448
+     0.38%  sqlite3       libc.so.6             [.] memcmp
+     0.37%  sqlite3       libm.so.6             [.] __sin_ifunc
+     0.36%  head          ld-linux-x86-64.so.2  [.] do_lookup_x
+     0.35%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3WhereClauseClear
+     0.35%  sqlite3       libc.so.6             [.] pthread_mutex_lock@@GLIBC_2.2.5
+     0.35%  echo          ld-linux-x86-64.so.2  [.] _dl_lookup_symbol_x
+     0.34%  sqlite3       libc.so.6             [.] malloc
+     0.34%  sqlite3       libsqlite3.so.0.8.6   [.] 0x00000000000bc725
+     0.34%  head          head                  [.] 0x0000000000257e57
+     0.34%  sqlite3       libc.so.6             [.] __underflow
+     0.33%  head          ld-linux-x86-64.so.2  [.] _dl_find_object_from_map
+     0.33%  sqlite3       ld-linux-x86-64.so.2  [.] _dl_check_map_versions
+     0.33%  sqlite3       ld-linux-x86-64.so.2  [.] _dl_map_object_from_fd
+     0.32%  sqlite3       libsqlite3.so.0.8.6   [.] 0x00000000000ef282
+     0.32%  sqlite3       libtinfo.so.6.6       [.] 0x000000000000e00f
+     0.32%  head          head                  [.] 0x0000000000540c1b
+     0.31%  bash          bash                  [.] get_new_window_size
+     0.31%  head          libc.so.6             [.] __GI___gettid
+     0.31%  head          head                  [.] 0x0000000000340970
+     0.30%  echo          [unknown]             [k] 0xffffffffb3a00b90
+     0.30%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3Int64ToText
+     0.29%  bash          [unknown]             [k] 0xffffffffb3a00b90
+     0.29%  bash          bash                  [.] make_variable_value
+     0.28%  seq           [unknown]             [k] 0xffffffffb3a00b90
+     0.28%  sqlite3       libc.so.6             [.] _IO_file_read
+     0.28%  sqlite3       libc.so.6             [.] __wcschr_ifunc
+     0.28%  sqlite3       libc.so.6             [.] __wcslen_ifunc
+     0.28%  sqlite3       libc.so.6             [.] __wcsnlen_ifunc
+     0.28%  sqlite3       libm.so.6             [.] logf@@GLIBC_2.27
+     0.27%  head          head                  [.] 0x000000000016101a
+     0.26%  tr            tr                    [.] 0x00000000004fb4d4
+     0.26%  seq           seq                   [.] 0x0000000000320a50
+     0.26%  echo          ld-linux-x86-64.so.2  [.] _dl_find_object_from_map
+     0.26%  bash          bash                  [.] 0x00000000000865a8
+     0.26%  echo          ld-linux-x86-64.so.2  [.] do_lookup_x
+     0.26%  sqlite3       sqlite3               [.] 0x00000000000188b0
+     0.26%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3AllocateIndexObject
+     0.26%  sqlite3       libc.so.6             [.] __mempcpy_avx_unaligned_erms
+     0.25%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3_create_module
+     0.25%  systemd-cat   libc.so.6             [.] __cxa_atexit
+     0.25%  head          libc.so.6             [.] _int_malloc
+     0.25%  sqlite3       libc.so.6             [.] _nss_files_parse_pwent
+     0.25%  head          head                  [.] 0x000000000014f0d3
+     0.25%  sqlite3       libc.so.6             [.] __nss_action_parse
+     0.25%  sqlite3       libc.so.6             [.] _itoa_word
+     0.25%  head          head                  [.] 0x0000000000162e01
+     0.25%  sqlite3       sqlite3               [.] 0x000000000000a9ca
+     0.25%  seq           ld-linux-x86-64.so.2  [.] _dl_lookup_symbol_x
+     0.25%  sqlite3       libsqlite3.so.0.8.6   [.] 0x0000000000123524
+     0.25%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3DbNNFreeNN
+     0.25%  sqlite3       libsqlite3.so.0.8.6   [.] 0x00000000000b55f0
+     0.25%  sqlite3       libsqlite3.so.0.8.6   [.] 0x000000000005fd81
+     0.25%  sqlite3       sqlite3               [.] 0x0000000000022325
+     0.25%  sqlite3       libc.so.6             [.] __strncmp_avx2
+     0.25%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3VdbeRecordCompareWithSkip
+     0.24%  head          head                  [.] 0x00000000001d4203
+     0.24%  sqlite3       libreadline.so.8.3    [.] 0x0000000000016dbb
+     0.24%  echo          echo                  [.] 0x00000000005341c3
+     0.24%  bash          bash                  [.] wait_for
+     0.24%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3HashInit
+     0.24%  echo          ld-linux-x86-64.so.2  [.] call_init.part.0
+     0.24%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3FinishCoding
+     0.24%  grep          libc.so.6             [.] _int_malloc
+     0.23%  echo          echo                  [.] 0x00000000003404fe
+     0.23%  sqlite3       libsqlite3.so.0.8.6   [.] 0x0000000000124e60
+     0.23%  sqlite3       libsqlite3.so.0.8.6   [.] 0x0000000000120d8b
+     0.23%  sqlite3       libsqlite3.so.0.8.6   [.] 0x000000000011e412
+     0.23%  sqlite3       libsqlite3.so.0.8.6   [.] 0x0000000000110990
+     0.23%  sqlite3       libsqlite3.so.0.8.6   [.] 0x0000000000111210
+     0.22%  find          libc.so.6             [.] internal_fnwmatch
+     0.22%  bash          bash                  [.] 0x00000000000e3c53
+     0.22%  head          head                  [.] 0x000000000028f822
+     0.22%  head          head                  [.] 0x000000000017dbe2
+     0.22%  bash          libc.so.6             [.] malloc
+     0.21%  head          head                  [.] 0x00000000005341bb
+     0.21%  head          head                  [.] 0x000000000056f131
+     0.21%  tr            ld-linux-x86-64.so.2  [.] do_lookup_x
+     0.21%  sqlite3       libc.so.6             [.] _IO_new_file_init_internal
+     0.21%  head          head                  [.] 0x0000000000353a2b
+     0.21%  sqlite3       libc.so.6             [.] _int_free_merge_chunk
+     0.21%  tr            tr                    [.] 0x00000000001e8f78
+     0.21%  sqlite3       libsqlite3.so.0.8.6   [.] 0x0000000000126fe0
+     0.21%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3WhereCodeOneLoopStart
+     0.20%  sqlite3       libsqlite3.so.0.8.6   [.] 0x00000000000c2221
+     0.20%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3StartTable
+     0.20%  bash          bash                  [.] 0x0000000000053e1d
+     0.20%  cat           ld-linux-x86-64.so.2  [.] strcmp
+     0.20%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3FindTable
+     0.20%  bash          bash                  [.] stop_pipeline
+     0.20%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3WhereTabFuncArgs
+     0.20%  bash          libc.so.6             [.] __strlen_avx2
+     0.20%  cat           cat                   [.] 0x000000000035ba2c
+     0.20%  bash          bash                  [.] add_or_supercede_exported_var
+     0.20%  sqlite3       libc.so.6             [.] fopen@@GLIBC_2.2.5
+     0.20%  sqlite3       libc.so.6             [.] __run_exit_handlers
+     0.19%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3WhereGetMask
+     0.19%  head          head                  [.] 0x000000000054528f
+     0.19%  bash          bash                  [.] 0x0000000000052274
+     0.19%  bash          bash                  [.] 0x0000000000095c60
+     0.19%  grep          grep                  [.] 0x00000000000060cb
+     0.19%  grep          ld-linux-x86-64.so.2  [.] _dl_lookup_symbol_x
+     0.19%  grep          libc.so.6             [.] malloc
+     0.19%  bash          bash                  [.] 0x00000000000515e6
+     0.19%  sqlite3       libsqlite3.so.0.8.6   [.] memcpy@plt
+     0.19%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3_column_name
+     0.18%  bash          bash                  [.] execute_command_internal
+     0.18%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3BtreeSetCacheSize
+     0.18%  sqlite3       libc.so.6             [.] strchr@plt
+     0.18%  sqlite3       libc.so.6             [.] _IO_seekoff_unlocked
+     0.18%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3PagerOpen
+     0.18%  sqlite3       libreadline.so.8.3    [.] 0x0000000000016d40
+     0.18%  bash          bash                  [.] execute_command
+     0.18%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3VdbeMemClearAndResize
+     0.18%  bash          bash                  [.] 0x0000000000083007
+     0.18%  sqlite3       libsqlite3.so.0.8.6   [.] 0x000000000009d3b0
+     0.18%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3_free
+     0.18%  bash          bash                  [.] 0x000000000008f2db
+     0.17%  sqlite3       libsqlite3.so.0.8.6   [.] 0x00000000000afe71
+     0.17%  grep          libpcre2-8.so.0.14.0  [.] 0x0000000000003340
+     0.17%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3EndTable
+     0.17%  bash          ld-linux-x86-64.so.2  [.] _dl_lookup_symbol_x
+     0.17%  grep          libc.so.6             [.] __memmove_avx_unaligned_erms
+     0.17%  grep          libc.so.6             [.] __wcsmbs_load_conv
+     0.17%  sqlite3       libsqlite3.so.0.8.6   [.] 0x0000000000096100
+     0.17%  bash          bash                  [.] clean_simple_command
+     0.17%  bash          bash                  [.] search_for_command
+     0.17%  systemd-cat   libm.so.6             [.] __atan2_finite@GLIBC_2.15
+     0.17%  bash          bash                  [.] 0x0000000000061ddf
+     0.17%  sqlite3       libc.so.6             [.] __memcpy_chk
+     0.17%  sqlite3       libc.so.6             [.] __strcmp_avx2
+     0.17%  sqlite3       libc.so.6             [.] _IO_fflush
+     0.17%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3DbMallocRaw
+     0.16%  sqlite3       libsqlite3.so.0.8.6   [.] 0x00000000000eabc6
+     0.16%  bash          bash                  [.] save_parser_state
+     0.16%  sqlite3       libc.so.6             [.] _IO_file_sync@@GLIBC_2.2.5
+     0.16%  sqlite3       libc.so.6             [.] strncmp
+     0.16%  grep          grep                  [.] 0x000000000001f54a
+     0.16%  bash          bash                  [.] dispose_words
+     0.16%  bash          bash                  [.] 0x0000000000079a1f
+     0.16%  sqlite3       libc.so.6             [.] getpwuid
+     0.16%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3WithPush
+     0.16%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3_exec
+     0.16%  find          libm.so.6             [.] __trunc_ifunc
+     0.16%  sqlite3       ld-linux-x86-64.so.2  [.] _dl_lookup_direct
+     0.16%  sqlite3       sqlite3               [.] 0x000000000000a77e
+     0.15%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3StatusHighwater
+     0.15%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3DefaultRowEst
+     0.15%  sqlite3       libsqlite3.so.0.8.6   [.] 0x00000000000c6f00
+     0.15%  sqlite3       libm.so.6             [.] __trunc_ifunc
+     0.15%  sqlite3       libc.so.6             [.] __wcpncpy_ifunc
+     0.15%  find          libc.so.6             [.] __strcmp_avx2
+     0.15%  sqlite3       libreadline.so.8.3    [.] 0x0000000000016dc6
+     0.15%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3ArrayAllocate
+     0.14%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3DbMallocRawNN
+     0.14%  sqlite3       libsqlite3.so.0.8.6   [.] 0x000000000009d3bb
+     0.14%  sqlite3       sqlite3               [.] 0x000000000000bd98
+     0.14%  sqlite3       libm.so.6             [.] __floor_ifunc
+     0.14%  sqlite3       sqlite3               [.] fflush@plt
+     0.14%  grep          ld-linux-x86-64.so.2  [.] strncmp
+     0.13%  sqlite3       libsqlite3.so.0.8.6   [.] sqlite3ExprCheckHeight
+     0.13%  sqlite3       libc.so.6             [.] _IO_cleanup
+     0.13%  sqlite3       libsqlite3.so.0.8.6   [.] 0x00000000000c660c
+     0.13%  sqlite3       libc.so.6             [.] cfree@GLIBC_2.2.5
+     0.13%  sqlite3       sqlite3               [.] 0x000000000002b68b
+     0.12%  sqlite3       libm.so.6             [.] __cos_ifunc
+     0.12%  sqlite3       libc.so.6             [.] _IO_getline_info
+     0.12%  bash          bash                  [.] fmtulong
+     0.11%  sqlite3       libsqlite3.so.0.8.6   [.] 0x00000000000ae3d0
+     0.10%  sqlite3       libsqlite3.so.0.8.6   [.] 0x00000000000c65ae
+     0.09%  sqlite3       libreadline.so.8.3    [.] 0x0000000000016db0
+     0.09%  bash          libc.so.6             [.] cfree@GLIBC_2.2.5
+     0.09%  grep          ld-linux-x86-64.so.2  [.] check_match
+     0.09%  sqlite3       libsqlite3.so.0.8.6   [.] 0x00000000000c6315
+     0.09%  grep          grep                  [.] 0x00000000000121d6
+     0.09%  sqlite3       libc.so.6             [.] __wcscpy_ifunc
+     0.09%  grep          grep                  [.] 0x000000000001f510
+     0.09%  grep          grep                  [.] 0x0000000000007547
+     0.08%  sqlite3       libsqlite3.so.0.8.6   [.] 0x00000000000b7b40
+     0.08%  head          libm.so.6             [.] __atanh_finite@GLIBC_2.15
+     0.08%  xargs         libc.so.6             [.] __sigsetjmp
+     0.07%  head          ld-linux-x86-64.so.2  [.] _dl_lookup_symbol_x
+     0.07%  head          ld-linux-x86-64.so.2  [.] _dl_cache_libcmp
+     0.06%  bash          bash                  [.] parse_and_execute
+     0.06%  bash          bash                  [.] find_variable
+     0.06%  grep          ld-linux-x86-64.so.2  [.] _dl_tls_static_surplus_init
+     0.06%  sqlite3       ld-linux-x86-64.so.2  [.] dl_main
+     0.05%  bash          bash                  [.] 0x000000000008df72
+     0.05%  xargs         libc.so.6             [.] __x86_cacheinfo_ifunc
+     0.05%  sqlite3       ld-linux-x86-64.so.2  [.] _dl_important_hwcaps
+     0.05%  find          ld-linux-x86-64.so.2  [.] handle_intel.constprop.0
+     0.04%  tr            [unknown]             [k] 0xffffffffb3a00b90
+     0.04%  bash          bash                  [.] 0x0000000000099ea0
+     0.04%  sqlite3       ld-linux-x86-64.so.2  [.] _dl_map_object_deps
+     0.04%  bash          bash                  [.] do_redirections
+     0.04%  bash          bash                  [.] 0x000000000006a5e4
+     0.04%  find          ld-linux-x86-64.so.2  [.] _dl_add_to_namespace_list
+     0.04%  sqlite3       ld-linux-x86-64.so.2  [.] _dl_process_pt_gnu_property
+     0.04%  sqlite3       ld-linux-x86-64.so.2  [.] __minimal_calloc
+     0.04%  xargs         ld-linux-x86-64.so.2  [.] check_match
+     0.03%  head          libm.so.6             [.] __exp_finite@GLIBC_2.15
+     0.03%  grep          ld-linux-x86-64.so.2  [.] dl_main
+     0.03%  cat           ld-linux-x86-64.so.2  [.] _dl_lookup_symbol_x
+     0.03%  run-parts     run-parts             [.] 0x00000000000026c2
+     0.03%  head          libm.so.6             [.] __atan_ifunc
+     0.03%  run-parts     libc.so.6             [.] re_search_internal
+     0.03%  bash          libc.so.6             [.] __wcslen_avx2
+     0.03%  run-parts     libc.so.6             [.] parse_expression
+     0.03%  sqlite3       ld-linux-x86-64.so.2  [.] get_common_cache_info.constprop.0
+     0.03%  bash          bash                  [.] 0x0000000000071a14
+     0.03%  head          ld-linux-x86-64.so.2  [.] check_match
+     0.02%  bash          bash                  [.] mbschr
+     0.02%  bash          bash                  [.] list_string
+     0.02%  tr            ld-linux-x86-64.so.2  [.] strcmp
+     0.02%  sqlite3       ld-linux-x86-64.so.2  [.] init_cpu_features.constprop.0
+     0.02%  bash          libc.so.6             [.] _IO_file_sync@@GLIBC_2.2.5
+     0.02%  bash          bash                  [.] read_builtin
+     0.02%  head          ld-linux-x86-64.so.2  [.] _dl_load_cache_lookup
+     0.02%  run-parts     ld-linux-x86-64.so.2  [.] _dl_cache_libcmp
+     0.02%  bash          bash                  [.] strvec_from_word_list
+     0.02%  xargs         ld-linux-x86-64.so.2  [.] version_check_doit
+     0.02%  bash          bash                  [.] 0x00000000000863a9
+     0.02%  bash          bash                  [.] 0x000000000005d434
+     0.02%  head          ld-linux-x86-64.so.2  [.] _dl_add_to_namespace_list
+     0.02%  sqlite3       ld-linux-x86-64.so.2  [.] _dl_map_new_object
+     0.02%  locale        libc.so.6             [.] __argp_parse
+     0.01%  grep          ld-linux-x86-64.so.2  [.] intel_check_word.constprop.0
+     0.01%  bash          bash                  [.] update_export_env_inplace
+     0.01%  bash          bash                  [.] 0x000000000007167e
+     0.01%  bash          bash                  [.] 0x00000000000e3bbd
+     0.01%  locale        ld-linux-x86-64.so.2  [.] do_lookup_x
+     0.01%  bash          libc.so.6             [.] __vfprintf_internal
+     0.01%  cat           ld-linux-x86-64.so.2  [.] _dl_cache_libcmp
+     0.01%  head          ld-linux-x86-64.so.2  [.] _dl_next_ld_env_entry
+     0.01%  bash          bash                  [.] 0x00000000000694f4
+     0.01%  xargs         libc.so.6             [.] __printf_buffer
+     0.01%  bash          libc.so.6             [.] __GI___ioctl
+     0.01%  bash          bash                  [.] sigaction@plt
+     0.01%  head          ld-linux-x86-64.so.2  [.] dl_main
+     0.01%  bash          bash                  [.] alloc_word_desc
+     0.01%  bash          bash                  [.] 0x00000000000694dc
+     0.01%  sqlite3       ld-linux-x86-64.so.2  [.] get_common_indices.constprop.0
+     0.01%  locale        ld-linux-x86-64.so.2  [.] check_match
+     0.01%  find          ld-linux-x86-64.so.2  [.] intel_check_word.constprop.0
+     0.01%  bash          bash                  [.] set_shellopts
+     0.01%  sqlite3       ld-linux-x86-64.so.2  [.] handle_intel.constprop.0
+     0.01%  xargs         libc.so.6             [.] __execvpe
+     0.01%  xargs         ld-linux-x86-64.so.2  [.] strchr
+     0.01%  head          ld-linux-x86-64.so.2  [.] _dl_lookup_map
+     0.01%  bash          bash                  [.] reset_terminating_signals
+     0.01%  bash          bash                  [.] zread
+     0.01%  bash          bash                  [.] 0x0000000000071729
+     0.01%  bash          bash                  [.] 0x000000000007df80
+     0.01%  bash          [unknown]             [k] 0xffffffffb3a00080
+     0.01%  xargs         [unknown]             [k] 0xffffffffb3a00b90
+     0.00%  locale-check  [unknown]             [k] 0xffffffffb3a00b90
+     0.00%  bash          bash                  [.] close_buffered_fd
+     0.00%  bash          bash                  [.] internal_getopt
+     0.00%  bash          bash                  [.] 0x0000000000079ea0
+     0.00%  locale-check  ld-linux-x86-64.so.2  [.] memmove
+     0.00%  bash          ld-linux-x86-64.so.2  [.] init_cpu_features.constprop.0
+     0.00%  head          ld-linux-x86-64.so.2  [.] __GI___tunables_init
+     0.00%  bash          bash                  [.] bind_variable
+     0.00%  bash          bash                  [.] change_flag
+     0.00%  bash          bash                  [.] clear_fifo_list
+     0.00%  bash          bash                  [.] default_tty_job_signals
+     0.00%  bash          bash                  [.] make_bare_word
+     0.00%  bash          bash                  [.] phash_search
+     0.00%  bash          bash                  [.] strlen@plt
+     0.00%  bash          bash                  [.] unset_builtin
+     0.00%  bash          bash                  [.] 0x0000000000035531
+     0.00%  bash          bash                  [.] 0x00000000000392ca
+     0.00%  bash          bash                  [.] 0x000000000003a778
+     0.00%  bash          bash                  [.] 0x0000000000051698
+     0.00%  bash          bash                  [.] 0x0000000000066f11
+     0.00%  bash          bash                  [.] 0x0000000000068704
+     0.00%  bash          bash                  [.] 0x0000000000068992
+     0.00%  bash          bash                  [.] 0x00000000000694c7
+     0.00%  bash          bash                  [.] 0x0000000000069500
+     0.00%  bash          bash                  [.] 0x000000000006a6bf
+     0.00%  bash          bash                  [.] 0x00000000000715d7
+     0.00%  bash          bash                  [.] 0x0000000000071884
+     0.00%  bash          bash                  [.] 0x0000000000071b97
+     0.00%  bash          bash                  [.] 0x000000000008f09a
+     0.00%  bash          bash                  [.] 0x00000000000980a3
+     0.00%  bash          bash                  [.] 0x000000000009a3c0
+     0.00%  bash          bash                  [.] 0x000000000009c7de
+     0.00%  bash          bash                  [.] 0x00000000000c09f7
+     0.00%  bash          bash                  [.] 0x00000000000c0dc2
+     0.00%  bash          bash                  [.] 0x00000000000c0e07
+     0.00%  bash          bash                  [.] 0x00000000000e3c50
+     0.00%  bash          ld-linux-x86-64.so.2  [.] _dl_setup_hash
+     0.00%  bash          ld-linux-x86-64.so.2  [.] _dl_start
+     0.00%  bash          ld-linux-x86-64.so.2  [.] _dl_sysdep_parse_arguments
+     0.00%  bash          libc.so.6             [.] __errno_location
+     0.00%  bash          libc.so.6             [.] __getpid
+     0.00%  bash          libc.so.6             [.] __memmove_avx_unaligned_erms
+     0.00%  bash          libc.so.6             [.] __memset_avx2_unaligned_erms
+     0.00%  bash          libc.so.6             [.] __sigaction
+     0.00%  find          ld-linux-x86-64.so.2  [.] __GI___tunables_init
+     0.00%  find          ld-linux-x86-64.so.2  [.] _dl_start
+     0.00%  find          ld-linux-x86-64.so.2  [.] init_cpu_features.constprop.0
+     0.00%  head          ld-linux-x86-64.so.2  [.] __minimal_calloc
+     0.00%  head          ld-linux-x86-64.so.2  [.] _dl_start
+     0.00%  head          ld-linux-x86-64.so.2  [.] _start
+     0.00%  head          ld-linux-x86-64.so.2  [.] init_cpu_features.constprop.0
+     0.00%  locale        ld-linux-x86-64.so.2  [.] _dl_load_cache_lookup
+     0.00%  locale        ld-linux-x86-64.so.2  [.] _dl_process_pt_gnu_property
+     0.00%  locale        ld-linux-x86-64.so.2  [.] dl_main
+     0.00%  locale-check  ld-linux-x86-64.so.2  [.] _dl_cache_libcmp
+     0.00%  locale-check  ld-linux-x86-64.so.2  [.] dl_main
+     0.00%  xargs         ld-linux-x86-64.so.2  [.] _dl_process_pt_gnu_property
+     0.00%  xargs         ld-linux-x86-64.so.2  [.] intel_check_word.constprop.0
+     0.00%  xargs         libc.so.6             [.] __strlen_avx2
+     0.00%  locale-check  ld-linux-x86-64.so.2  [.] do_lookup_x
+     0.00%  bash          bash                  [.] 0x000000000009636a
+     0.00%  bash          libc.so.6             [.] _int_malloc
+     0.00%  head          ld-linux-x86-64.so.2  [.] _dl_hwcaps_split_masked
+
+
+#
+# (Cannot load tips.txt file, please install perf!)
+#
